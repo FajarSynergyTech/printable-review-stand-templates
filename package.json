@@ -1,0 +1,14 @@
+{
+  "name": "@fajarsynergytech/printable-review-stand-templates",
+  "version": "1.0.0",
+  "description": "Neutral, zero-review-gating printable A5 and A6 Google Review QR counter-stand templates with strict HTTPS URL validation and safe XML escaping.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test test/templates.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
